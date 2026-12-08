@@ -65,6 +65,7 @@
 | [0203-remove-linked-list-elements](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0328-odd-even-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/2487-remove-nodes-from-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [0203-remove-linked-list-elements](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0509-fibonacci-number) |
+| [2487-remove-nodes-from-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/2487-remove-nodes-from-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -200,6 +202,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0682-baseball-game) |
+| [2487-remove-nodes-from-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/2487-remove-nodes-from-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -280,4 +283,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/princehenry1987/DSA-journey-Zero-to-Advance/tree/master/2487-remove-nodes-from-linked-list) |
 <!---LeetCode Topics End-->
